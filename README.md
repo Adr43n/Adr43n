@@ -58,6 +58,22 @@ J'aime transformer des données brutes en quelque chose d'utile : les collecter,
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
+## Activité
+
+<p align="center">
+  <img src="stats/langages.svg" width="49%" alt="Langages de mes projets publics">
+  <img src="stats/chiffres.svg" width="49%" alt="Mes chiffres GitHub">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adr43n/Adr43n/output/github-snake-dark.svg">
+    <img alt="Serpent qui parcourt mon calendrier de contributions" src="https://raw.githubusercontent.com/Adr43n/Adr43n/output/github-snake.svg">
+  </picture>
+</p>
+
+<sub>Cartes et serpent régénérés chaque jour par GitHub Actions (<code>scripts/generer_stats.py</code>).</sub>
+
 ---
 
 <p align="center">Un projet vous intéresse ou vous cherchez un stagiaire data ? <a href="https://www.linkedin.com/in/adrien-basset-911720384">Écrivez-moi sur LinkedIn</a>.</p>
