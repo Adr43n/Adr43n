@@ -27,7 +27,7 @@ J'aime transformer des données brutes en quelque chose d'utile : les collecter,
 | 🤖 [**Agent IA Open Food Facts**](https://github.com/Adr43n/agent-ia-openfoodfacts) | Agent qui répond aux questions sur des produits alimentaires : RAG sur la base Open Food Facts, estimation du Nutri-Score, produits similaires mieux notés, explication des additifs | Python · LangChain · FAISS · Mistral · SQLite |
 | 🩺 [**Classification du cancer du sein**](https://github.com/Adr43n/hackathon-ml-cancer-sein) | Pipeline ML de bout en bout : exploration, imputation, normalisation, comparaison de 6 modèles, évaluation orientée dépistage | Python · pandas · scikit-learn |
 | 📊 [**Dashboard Stack Overflow 2023**](https://github.com/Adr43n/dashboard-stackoverflow-2023) | Tableau de bord web interactif sur l'enquête développeurs Stack Overflow : revenus par profil, technologies | JavaScript · Chart.js |
-| 🏠 [**Gestion locative**](https://github.com/Adr43n/ProjetLocation) | Application de gestion immobilière : biens, locataires, contrats, factures, archives | Java · Swing · Oracle SQL · PL/SQL |
+| 🏠 [**Gestion locative**](https://github.com/Adr43n/Projet_Location) | Application de gestion immobilière : biens, locataires, contrats, factures, archives | Java · Swing · Oracle SQL · PL/SQL |
 | ⚽ [**Gestion d'équipe de foot**](https://github.com/Adr43n/ProjetPHP) | Application web pour gérer un effectif, préparer les feuilles de match et suivre les statistiques | PHP · MVC · MySQL |
 | 🕸️ [**Algorithmes de graphes**](https://github.com/Adr43n/graphes_algorithmes) | Génération de graphes, plus courts chemins, parcours, expériences sur la performance et la connexité | Python · NetworkX · Matplotlib |
 
