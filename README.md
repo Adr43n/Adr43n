@@ -1,93 +1,63 @@
-#  Bienvenue sur mon GitHub !
-
-![Typing SVG](https://readme-typing-svg.demolab.com?size=24&duration=4000&pause=1000&color=1E90FF&center=true&vCenter=true&width=600&lines=Bonjour%2C+je+m'appelle+Adrien+Basset;Hello%2C+my+name+is+Adrien+Basset)
-
----
-
-##  À propos de moi
-
- Étudiant en informatique, passionné par le **développement logiciel**, la **qualité du code**, les **bases de données** et les **systèmes d’information**.  
- Intéressé par le **développement backend**, la **data / BI**, ainsi que les **bonnes pratiques de génie logiciel**.  
- Toujours motivé pour apprendre, expérimenter et améliorer mes compétences à travers des projets concrets.
-
----
-
-##  Compétences techniques
-
-###  Langages
-![Ada](https://img.shields.io/badge/Ada-FF5733?style=for-the-badge&logo=ada)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle)
-
----
-
-###  Outils & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi)
-![KNIME](https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco)
-
----
-
-###  Bases de données
-- SQL avancé (JOIN, sous-requêtes, contraintes)
-- PL/SQL (procédures, fonctions, triggers)
-- Modélisation relationnelle et normalisation
-
----
-
-###  Tests & Qualité logicielle
-- Tests unitaires avec **JUnit 4** et **JUnit 5**
-- Qualité logicielle
-- Bonnes pratiques de développement
-- Validation et vérification du code
-
----
-
-###  Mathématiques & Sécurité
-- Cryptographie (symétrique et asymétrique)
-- Cryptographie appliquée à la sécurité informatique
-- Probabilités
-- Notions de sécurité des systèmes d’information
-
----
-
-###  Gestion & Méthodes
-- Gestion de projet
-- Méthodes agiles (Scrum, Kanban)
-- UML
-- Trello
-- Notions de comptabilité
-
----
-
-##  Statistiques GitHub
-
-<p align="center"> 
-  <img src="https://github-readme-stats.vercel.app/api?username=Adr43n&show_icons=true&theme=radical" alt="Stats GitHub" height="200"/> 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adr43n&layout=compact&theme=radical" alt="Langages les plus utilisés" height="200"/>
-</p
----
-
-## Contribution Snake
+<h1 align="center">Adrien Basset</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yeadonaye/yeadonaye/output/github-contribution-grid-snake-dark.svg" />
+  <b>Étudiant en 3<sup>e</sup> année de BUT Informatique · parcours données · IUT de Toulouse</b><br>
+  🎯 Je recherche un <b>stage en data / IA</b> à partir de <b>mars 2027</b> (10 à 16 semaines)
 </p>
 
-Merci de visiter mon profil  
-N’hésitez pas à **explorer mes projets** ou à me contacter !
+<p align="center">
+  <a href="https://www.linkedin.com/in/adrien-basset-911720384"><img src="https://img.shields.io/badge/LinkedIn-Adrien%20Basset-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:adrienbasset15@gmail.com"><img src="https://img.shields.io/badge/Email-adrienbasset15%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+---
+
+## À propos
+
+J'aime transformer des données brutes en quelque chose d'utile : les collecter, les nettoyer, les modéliser, puis les rendre lisibles avec un tableau de bord ou un modèle.
+
+- **Cette année (BUT 3)** : machine learning et deep learning, données massives, NoSQL (MongoDB, Neo4j), entrepôts de données et ETL (Talend), statistique inférentielle.
+- **Stage chez Breezia** (avril – juillet 2026) : outil de web scraping en Python pour collecter et structurer des données d'entreprises, et automatiser une partie de la prospection commerciale.
+
+## Projets
+
+| Projet | Ce que ça fait | Stack |
+|---|---|---|
+| 🤖 [**Agent IA Open Food Facts**](https://github.com/Adr43n/agent-ia-openfoodfacts) | Agent qui répond aux questions sur des produits alimentaires : RAG sur la base Open Food Facts, estimation du Nutri-Score, produits similaires mieux notés, explication des additifs | Python · LangChain · FAISS · Mistral · SQLite |
+| 🩺 [**Classification du cancer du sein**](https://github.com/Adr43n/hackathon-ml-cancer-sein) | Pipeline ML de bout en bout : exploration, imputation, normalisation, comparaison de 6 modèles, évaluation orientée dépistage | Python · pandas · scikit-learn |
+| 📊 [**Dashboard Stack Overflow 2023**](https://github.com/Adr43n/dashboard-stackoverflow-2023) | Tableau de bord web interactif sur l'enquête développeurs Stack Overflow : revenus par profil, technologies | JavaScript · Chart.js |
+| 🏠 [**Gestion locative**](https://github.com/Adr43n/ProjetLocation) | Application de gestion immobilière : biens, locataires, contrats, factures, archives | Java · Swing · Oracle SQL · PL/SQL |
+| ⚽ [**Gestion d'équipe de foot**](https://github.com/Adr43n/ProjetPHP) | Application web pour gérer un effectif, préparer les feuilles de match et suivre les statistiques | PHP · MVC · MySQL |
+| 🕸️ [**Algorithmes de graphes**](https://github.com/Adr43n/graphes_algorithmes) | Génération de graphes, plus courts chemins, parcours, expériences sur la performance et la connexité | Python · NetworkX · Matplotlib |
+
+## Compétences
+
+**Data & IA**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/Keras%20%2F%20TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Talend](https://img.shields.io/badge/Talend-FF6D70?style=flat-square)
+![KNIME](https://img.shields.io/badge/KNIME-FDD800?style=flat-square&logo=knime&logoColor=black)
+
+**Bases de données**<br>
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle%20%C2%B7%20PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+**Développement & outils**<br>
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+---
+
+<p align="center">Un projet vous intéresse ou vous cherchez un stagiaire data ? <a href="https://www.linkedin.com/in/adrien-basset-911720384">Écrivez-moi sur LinkedIn</a>.</p>
