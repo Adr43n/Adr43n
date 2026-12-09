@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/adrien-basset-911720384"><img src="https://img.shields.io/badge/LinkedIn-Adrien%20Basset-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:adrienbasset15@gmail.com"><img src="https://img.shields.io/badge/Email-adrienbasset15%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://adr43n.github.io/PortfolioV2/"><img src="https://img.shields.io/badge/Portfolio-en%20ligne-5B9BD5?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/Adr43n/Adr43n/blob/main/cv/CV_Adrien_Basset.pdf"><img src="https://img.shields.io/badge/CV-PDF-1D5B79?style=flat-square&logo=readthedocs&logoColor=white" alt="CV en PDF"></a>
 </p>
 
